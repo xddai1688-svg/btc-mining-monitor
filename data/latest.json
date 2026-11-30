@@ -1,12 +1,14 @@
 {
- "updated_utc": "2026-11-29T07:46:27+00:00",
- "date": "2026-11-29",
+ "updated_utc": "2026-11-30T08:47:10+00:00",
+ "date": "2026-11-30",
  "sources_ok": {
   "network": true,
-  "miners": true,
+  "miners": false,
   "stocks": true
  },
- "warnings": [],
+ "warnings": [
+  "miners: parse produced 0 rows — check debug/ziven_last.html"
+ ],
  "notes": [
   "stocks: primary source unavailable, used yahoo fallback"
  ]
